@@ -100,7 +100,7 @@ Si el equipo está conectado a una alarma, prueba todo el camino: que la zona re
 
 Pide propuestas con desglose de equipo, instalación, monitoreo, propiedad del hardware y mantenimiento. Pregunta qué claves, planos y registros quedan para el condominio si cambia de proveedor. El día de una renovación, una contraseña que solo conoce un tercero puede costar más que el equipo.
 
-La [ficha de SEPRICO Seguridad Privada para Condominios en el directorio](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/) señala que trabaja en vivienda de CDMX y Estado de México. Su página de [alarmas y protección perimetral](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/alarmas-y-proteccion-perimetral/) declara sensores en barda, azoteas y accesos secundarios conectados a central, con verificación previa según el protocolo pactado.
+La ficha de [SEPRICO Seguridad Privada para Condominios](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/) en el directorio señala que trabaja en vivienda de CDMX y Estado de México. Su página de [alarmas y protección perimetral](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/alarmas-y-proteccion-perimetral/) declara sensores en barda, azoteas y accesos secundarios conectados a central, con verificación previa según el protocolo pactado.
 
 Eso es una referencia práctica para cotizar: solicita que la propuesta nombre zonas, respuesta, mantenimiento y entregables. El cerco no reemplaza acuerdos vecinales ni una barda conservada; ayuda cuando forma parte de una operación que sabe detectar, verificar y corregir.
 

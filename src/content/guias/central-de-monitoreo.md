@@ -108,7 +108,7 @@ Las imágenes de personas identificables y los registros de acceso deben tratars
 
 El contrato y la operación deben distinguir entre monitorear para atender eventos y usar video para otros fines. Un archivo que circula sin control por teléfonos personales dificulta proteger la información y también acreditar qué se entregó realmente. Para cada respaldo, conviene conservar fecha, rango de horas, cámara, motivo de la solicitud, autorización y persona que lo recibió.
 
-La [ficha de GUPRI Seguridad Privada](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/) indica que la empresa declara cobertura en varias plazas y servicios de monitoreo CCTV. Antes de contratar, solicita directamente los documentos, alcance operativo y condiciones que correspondan a tu caso. El directorio no audita la operación ni participa en el contrato.
+La ficha de [GUPRI Seguridad Privada](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/) indica que la empresa declara cobertura en varias plazas y servicios de monitoreo CCTV. Antes de contratar, solicita directamente los documentos, alcance operativo y condiciones que correspondan a tu caso. El directorio no audita la operación ni participa en el contrato.
 
 ## Cómo pedir y comparar una cotización
 

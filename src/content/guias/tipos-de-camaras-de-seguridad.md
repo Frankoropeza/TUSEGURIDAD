@@ -142,6 +142,6 @@ Tres preguntas ordenan la decisión mejor que cualquier ficha técnica:
 
 Si el sistema lo va a instalar un tercero, la página de [instalación de cámaras de seguridad](/servicios/instalacion-de-camaras-de-seguridad/) explica qué exigir en la cotización, y la guía de [DVR y NVR](/guias/dvr-y-nvr-que-son/) detalla el equipo que graba. Para ver instaladores por estado, entra al rubro de [CCTV y videovigilancia](/categorias/cctv-videovigilancia/).
 
-Como referencia de información publicada, la [ficha de SeguridadPrivadaMX](/categorias/seguridad-privada/cdmx/seguridadprivadamx/) tiene una página de [cámaras y monitoreo](/categorias/seguridad-privada/cdmx/seguridadprivadamx/camaras-y-monitoreo/). Puedes utilizarla para preguntar por equipos, almacenamiento y responsabilidades. Su inclusión no acredita compatibilidad, desempeño, permisos ni calidad y no constituye una recomendación de contratación.
+Como referencia de información publicada, la ficha de [SeguridadPrivadaMX](/categorias/seguridad-privada/cdmx/seguridadprivadamx/) tiene una página de [cámaras y monitoreo](/categorias/seguridad-privada/cdmx/seguridadprivadamx/camaras-y-monitoreo/). Puedes utilizarla para preguntar por equipos, almacenamiento y responsabilidades. Su inclusión no acredita compatibilidad, desempeño, permisos ni calidad y no constituye una recomendación de contratación.
 
 > TuSeguridad es un directorio y no vende ni instala cámaras. Esta guía describe tipos de equipo de uso común; las especificaciones exactas de cada modelo las da el fabricante.

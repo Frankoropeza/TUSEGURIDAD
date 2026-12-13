@@ -97,7 +97,7 @@ Pide manuales, claves administrativas, respaldo del padrón y registro de garant
 
 ## Servicio residencial para comparar el alcance
 
-La [ficha de SEPRICO Seguridad Privada para Condominios en el directorio](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/) señala que su operación se concentra en vivienda de CDMX y Estado de México. Su página de [control de acceso vehicular y peatonal](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/control-de-acceso-vehicular-y-peatonal/) declara registro digital de visitas, proveedores y vehículos, validado con el residente y asentado con entrada y salida.
+La ficha de [SEPRICO Seguridad Privada para Condominios](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/) en el directorio señala que su operación se concentra en vivienda de CDMX y Estado de México. Su página de [control de acceso vehicular y peatonal](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/control-de-acceso-vehicular-y-peatonal/) declara registro digital de visitas, proveedores y vehículos, validado con el residente y asentado con entrada y salida.
 
 Úsalo como lista de preguntas para cualquier proveedor: quién valida, qué queda registrado, quién administra las altas y bajas, y cómo se recupera la información ante un incidente. La tecnología correcta es la que deja esas respuestas claras todos los días, incluso cuando la caseta está bajo presión.
 

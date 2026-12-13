@@ -271,7 +271,7 @@ const jsonld: Record<string, unknown> = {
               {textoContacto} <span aria-hidden="true">→</span>
             </a>
           )}
-          <a href={fichaPath} class="label underline-hover">Ver la ficha de la empresa →</a>
+          <a href={fichaPath} class="label underline-hover">{e.nombre} →</a>
         </div>
 
         {p.entregables.length > 0 && (
@@ -515,7 +515,7 @@ const jsonld: Record<string, unknown> = {
               {sinPagina.map((s) => s.nombre).join(' · ')}
             </p>
             <a href={fichaPath} class="label underline-hover mt-4 inline-block">
-              Ver la ficha completa →
+              {e.nombre} →
             </a>
           </div>
         )}
@@ -580,7 +580,7 @@ const jsonld: Record<string, unknown> = {
       <div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
         <p class="label">[ {idx('otros')} — Más de esta empresa ]</p>
         <a href={fichaPath} class="label underline-hover">
-          Ver los {nn(declarados.length)} servicios →
+          {nn(declarados.length)} servicios →
         </a>
       </div>
 
@@ -594,7 +594,7 @@ const jsonld: Record<string, unknown> = {
             titulo={h.data.nombre}
             meta={`${nombreRubro} / ${plazaCorta}`}
             descripcion={descripcionDe.get(h.data.slug) ?? h.data.descripcion}
-            pie="Ver el servicio"
+            pie={h.data.nombre}
             foto={fotoDe(h.data.nombre, fotoDeclarada.get(h.data.slug), i)}
             laminaTexto={h.data.nombre.slice(0, 2)}
           />

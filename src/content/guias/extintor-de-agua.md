@@ -113,7 +113,7 @@ Evita dos atajos: comprar todos los equipos iguales y asumir que lo que funcion�
 
 LGA Contra Incendios declara que selecciona extintores por las clases de fuego presentes en cada área y ofrece [venta de extintores certificados](/categorias/seguridad-contra-incendios/queretaro/lga-contra-incendios/venta-de-extintores-certificados/). También publica un servicio de [recarga de extintores](/categorias/seguridad-contra-incendios/queretaro/lga-contra-incendios/recarga-de-extintores/) con verificación del cilindro, válvula, manguera y presión antes de recargar.
 
-Consulta los alcances declarados en la [ficha de LGA Contra Incendios en el directorio](/categorias/seguridad-contra-incendios/queretaro/lga-contra-incendios/). Antes de contratar, confirma qué equipo corresponde a cada área, cómo documentará el servicio y qué debe hacer tu personal durante las revisiones mensuales.
+Consulta los alcances declarados en la ficha de [LGA Contra Incendios](/categorias/seguridad-contra-incendios/queretaro/lga-contra-incendios/) en el directorio. Antes de contratar, confirma qué equipo corresponde a cada área, cómo documentará el servicio y qué debe hacer tu personal durante las revisiones mensuales.
 
 La elección debe mantenerse viva. Si el archivo se convierte en cuarto de impresión, si la bodega empieza a guardar pinturas o si se instala una cafetera industrial, vuelve a revisar el agente disponible. Cambiar la actividad puede convertir un extintor bien elegido en un equipo insuficiente para el nuevo escenario.
 

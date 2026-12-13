@@ -210,7 +210,7 @@ const stats = [
     <div class="flex flex-wrap items-baseline justify-between gap-4">
       <p class="label">[ {ix('directorio')} — En el directorio ]</p>
       <a href={`/categorias/${categoria.id}/`} class="label underline-hover">
-        Ver el rubro completo →
+        {r.nombre} →
       </a>
     </div>
 
@@ -240,7 +240,7 @@ const stats = [
           {padron && ' El padrón oficial de la autoridad sí está publicado más abajo.'}
         </p>
         <div class="mt-8 flex flex-wrap gap-3">
-          <a href={`/categorias/${categoria.id}/`} class="cta">Ver el rubro</a>
+          <a href={`/categorias/${categoria.id}/`} class="cta">{r.nombre}</a>
           <a href="/registrar/" class="cta-solid">Registrar mi empresa →</a>
         </div>
       </div>
@@ -383,7 +383,7 @@ const stats = [
 
       <div class="mt-10 flex flex-wrap gap-3">
         <a href="/registrar/" class="cta-solid">¿Es tu empresa? Reclama tu ficha →</a>
-        <a href={`/ciudades/${ciudad.id}/`} class="cta">Ver la plaza completa</a>
+        <a href={`/ciudades/${ciudad.id}/`} class="cta">{c.nombre}</a>
       </div>
     </section>
   )}
@@ -433,7 +433,7 @@ const stats = [
               en el supuesto de la autorización federal, que es un documento adicional.
             </p>
             <a href={`/ciudades/${ciudad.id}/`} class="label underline-hover mt-6 inline-block text-signal">
-              Ver la plaza completa →
+              {c.nombre} →
             </a>
           </div>
         </div>

@@ -102,7 +102,7 @@ La tabla no sustituye una cotización. Sirve para no empezar por el artículo m�
 
 ## Una referencia para privadas y cotos
 
-La [ficha de SEPRICO Seguridad Privada para Condominios en el directorio](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/) indica que atiende vivienda en CDMX y Estado de México. Para desarrollos horizontales, su página de [seguridad para fraccionamientos y cotos](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/seguridad-para-fraccionamientos-y-cotos/) declara caseta vehicular, rondín de barda y acreditación de cuadrillas en privadas y fraccionamientos.
+La ficha de [SEPRICO Seguridad Privada para Condominios](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/) en el directorio indica que atiende vivienda en CDMX y Estado de México. Para desarrollos horizontales, su página de [seguridad para fraccionamientos y cotos](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/seguridad-para-fraccionamientos-y-cotos/) declara caseta vehicular, rondín de barda y acreditación de cuadrillas en privadas y fraccionamientos.
 
 Pide a cualquier proveedor que transforme esas ideas en un alcance revisable: accesos, perímetro, rondines, controles y reportes. La prevención funciona cuando cada medida tiene dueño, rutina y evidencia de que sigue operando.
 

@@ -119,7 +119,7 @@ Cuando el botón se use en una app, revisa qué ocurre si la persona cambia de t
 
 ## Dónde evaluar un servicio ligado a emergencias
 
-En la [ficha de SeguridadPrivadaMX en el directorio](/categorias/seguridad-privada/cdmx/seguridadprivadamx/), la empresa declara ofrecer botón de pánico en app, protocolo escrito por tipo de evento y coordinación con autoridades de la demarcación correspondiente. No presenta esa información como una garantía; comprueba el alcance, los permisos y el flujo operativo que aplicaría a tu dirección.
+En la ficha de [SeguridadPrivadaMX](/categorias/seguridad-privada/cdmx/seguridadprivadamx/) en el directorio, la empresa declara ofrecer botón de pánico en app, protocolo escrito por tipo de evento y coordinación con autoridades de la demarcación correspondiente. No presenta esa información como una garantía; comprueba el alcance, los permisos y el flujo operativo que aplicaría a tu dirección.
 
 Su servicio de [alarmas e intrusión](/categorias/seguridad-privada/cdmx/seguridadprivadamx/alarmas-e-intrusion/) señala sensores, botones y enlace a central, con verificación según el protocolo acordado. También puedes consultar su página de [respuesta a emergencias](/categorias/seguridad-privada/cdmx/seguridadprivadamx/respuesta-a-emergencias/) para revisar el enfoque de directorios, contactos y secuencias por inmueble.
 

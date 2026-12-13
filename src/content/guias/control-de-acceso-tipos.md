@@ -116,7 +116,7 @@ Una solución viable también considera el hábito de quienes la usarán. Un con
 
 ## Referencia de servicio para tu evaluación
 
-La [ficha de SeguridadPrivadaMX en el directorio](/categorias/seguridad-privada/cdmx/seguridadprivadamx/) declara un servicio para condominios y residenciales que incluye registro digital de visitantes con foto, acceso biométrico para residentes, lectura de placas y autorización desde una app. Toma esa información como declaración comercial y verifica documentos, alcances y condiciones antes de contratar.
+La ficha de [SeguridadPrivadaMX](/categorias/seguridad-privada/cdmx/seguridadprivadamx/) en el directorio declara un servicio para condominios y residenciales que incluye registro digital de visitantes con foto, acceso biométrico para residentes, lectura de placas y autorización desde una app. Toma esa información como declaración comercial y verifica documentos, alcances y condiciones antes de contratar.
 
 En su página de [control de accesos](/categorias/seguridad-privada/cdmx/seguridadprivadamx/control-de-accesos/), la empresa indica que registra entrada y salida, y que contempla un procedimiento cuando falla algún método. Ese último punto merece una demostración en tu inmueble. Si además necesitas una presencia en el acceso, compáralo con un esquema de [guardias de seguridad](/servicios/guardias-de-seguridad/).
 

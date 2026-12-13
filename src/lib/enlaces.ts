@@ -132,7 +132,7 @@ export function bloqueRubros(
   const conteo = conteoPorRubro(d);
   return {
     titulo: opts.titulo ?? 'Rubros del directorio',
-    verTodo: { titulo: 'Ver todos los rubros', href: '/categorias/' },
+    verTodo: { titulo: 'Rubros', href: '/categorias/' },
     enlaces: d.categorias
       .filter((c) => c.id !== opts.excluir)
       .map((c) => ({
@@ -154,7 +154,7 @@ export function bloqueCiudades(
 
   return {
     titulo: opts.titulo ?? 'Estados',
-    verTodo: { titulo: 'Ver los 32 estados', href: '/ciudades/' },
+    verTodo: { titulo: '32 estados', href: '/ciudades/' },
     enlaces: d.ciudades
       .filter((c) => c.id !== opts.excluir && (!permitidas || permitidas.has(c.id)))
       // con 32 entidades no caben todas: primero las que sí tienen padrón
@@ -174,7 +174,7 @@ export function bloqueServicios(
 ): BloqueEnlaces {
   return {
     titulo: opts.titulo ?? 'Servicios',
-    verTodo: { titulo: 'Ver todos los servicios', href: '/servicios/' },
+    verTodo: { titulo: 'Servicios', href: '/servicios/' },
     enlaces: d.servicios
       .filter((s) => s.id !== opts.excluir)
       .filter((s) => !opts.soloRubro || s.data.rubro === opts.soloRubro)
@@ -191,7 +191,7 @@ export function bloqueGuias(
 
   return {
     titulo: opts.titulo ?? 'Guías',
-    verTodo: { titulo: 'Ver todas las guías', href: '/guias/' },
+    verTodo: { titulo: 'Guías', href: '/guias/' },
     enlaces: d.guias
       .filter((g) => g.id !== opts.excluir)
       .filter((g) => !opts.soloRubro || g.data.rubros.includes(opts.soloRubro))
@@ -209,7 +209,7 @@ export function bloqueEmpresas(
 
   return {
     titulo: opts.titulo ?? 'Empresas',
-    verTodo: { titulo: 'Ver padrón completo', href: '/empresas/' },
+    verTodo: { titulo: 'Padrón completo', href: '/empresas/' },
     enlaces: d.empresas
       .filter((e) => e.id !== opts.excluir)
       .filter((e) => !opts.rubro || rubrosDe(e).includes(opts.rubro))
@@ -254,7 +254,7 @@ export function bloqueCruces(
     if (!rubro) return { titulo: opts.titulo ?? 'Por plaza', enlaces: [] };
     return {
       titulo: opts.titulo ?? 'Este rubro por estado',
-      verTodo: { titulo: 'Ver los 32 estados', href: `/categorias/${rubro.id}/#estados` },
+      verTodo: { titulo: '32 estados', href: `/categorias/${rubro.id}/#estados` },
       enlaces: porPadron
         .filter((c) => c.id !== opts.excluirCiudad)
         .slice(0, lim)

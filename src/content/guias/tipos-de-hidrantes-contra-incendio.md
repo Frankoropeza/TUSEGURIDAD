@@ -116,7 +116,7 @@ Pintar el gabinete no resuelve una válvula cerrada, una manguera deteriorada o 
 
 El personal del inmueble puede reportar anomalías visibles, como acceso bloqueado, corrosión, sellos rotos o una puerta que no abre. Pero el mantenimiento de una red bajo presión y sus pruebas requieren el criterio técnico correspondiente. Documenta lo hallado y atiende las desviaciones antes de que un simulacro revele que el punto no está disponible.
 
-Para componentes o refacciones, la [ficha de GAMA DE MÉXICO en el directorio](/categorias/seguridad-contra-incendios/cdmx/gamademexico/) describe suministro de gabinetes, hidrantes, válvulas, mangueras y conexiones. La empresa declara que solicita datos del sistema antes de recomendar una pieza. Lleva esos datos a la cotización y deja por escrito quién instalará y quién realizará las pruebas posteriores.
+Para componentes o refacciones, la ficha de [GAMA DE MÉXICO](/categorias/seguridad-contra-incendios/cdmx/gamademexico/) en el directorio describe suministro de gabinetes, hidrantes, válvulas, mangueras y conexiones. La empresa declara que solicita datos del sistema antes de recomendar una pieza. Lleva esos datos a la cotización y deja por escrito quién instalará y quién realizará las pruebas posteriores.
 
 ## Tu inventario mínimo antes de pedir una cotización
 

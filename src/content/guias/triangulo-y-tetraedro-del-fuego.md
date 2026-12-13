@@ -103,7 +103,7 @@ También es un error usar el triángulo como permiso para actuar solo. El modelo
 
 ## Una referencia para el análisis por áreas
 
-Según su ficha, [FIREFIGHTER.COM.MX](https://firefighter.com.mx/) declara suministrar extintores para clases A, B, C, D y K, con cálculo por zona, señalización y ciclo de recarga. Revisa su [ficha de FIREFIGHTER.COM.MX en el directorio](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/) y la página de [extintores por clase de fuego](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/extintores-por-clase-de-fuego/).
+Según su ficha, [FIREFIGHTER.COM.MX](https://firefighter.com.mx/) declara suministrar extintores para clases A, B, C, D y K, con cálculo por zona, señalización y ciclo de recarga. Revisa su ficha de [FIREFIGHTER.COM.MX](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/) en el directorio y la página de [extintores por clase de fuego](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/extintores-por-clase-de-fuego/).
 
 Para llevar el análisis a la operación diaria, revisa también la guía de [extintores para tu negocio](/guias/extintores-para-tu-negocio/). La conversación útil con un proveedor empieza por los combustibles y actividades de cada zona, no por pedir “un extintor grande”.
 

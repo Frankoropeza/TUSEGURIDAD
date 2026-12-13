@@ -99,7 +99,7 @@ Revisar un permiso aislado deja fuera la pregunta principal: si cubre precisamen
 
 No uses un logotipo, una asociación gremial o una imagen de un uniforme como equivalencia de esos datos. Pueden ayudar a reconocer una marca, pero no identifican necesariamente al titular del permiso. Cuando el vendedor dice pertenecer a un grupo, pide el nombre de la sociedad que prestará tu servicio y el documento que le corresponde.
 
-Como referencia para practicar esa separación, la [ficha de Virelta Seguridad Privada](/categorias/seguridad-privada/cdmx/virelta-seguridad-privada/) enlaza un servicio de [guardias intramuros](/categorias/seguridad-privada/cdmx/virelta-seguridad-privada/guardias-intramuros/). La descripción comercial sirve para formular preguntas sobre el alcance. Esta guía no confirma la autorización de esa empresa, no emite un aval y no recomienda contratarla por aparecer en el directorio.
+Como referencia para practicar esa separación, la ficha de [Virelta Seguridad Privada](/categorias/seguridad-privada/cdmx/virelta-seguridad-privada/) enlaza un servicio de [guardias intramuros](/categorias/seguridad-privada/cdmx/virelta-seguridad-privada/guardias-intramuros/). La descripción comercial sirve para formular preguntas sobre el alcance. Esta guía no confirma la autorización de esa empresa, no emite un aval y no recomienda contratarla por aparecer en el directorio.
 
 ## Si buscas en un padrón, registra también sus límites
 

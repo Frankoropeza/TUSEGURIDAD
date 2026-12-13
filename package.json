@@ -21,7 +21,7 @@
     "test:html": "node scripts/qa/audit-html.mjs",
     "test:qa": "node scripts/qa/run-all.mjs",
     "astro": "astro",
-    "postbuild": "node scripts/sitemap-check.mjs"
+    "postbuild": "node scripts/sitemap-check.mjs && node scripts/check-anclas.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^8.1.6",

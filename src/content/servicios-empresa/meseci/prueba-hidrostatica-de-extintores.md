@@ -230,7 +230,7 @@ Si tu empresa tiene inventario en Álvaro Obregón, Coyoacán, Iztapalapa o
 Venustiano Carranza en CDMX, o en Naucalpan, Ecatepec, Tultitlán y Atizapán
 en el Estado de México, la prueba se programa con recolección en sitio. Para
 conocer el resto de servicios de MESECI, la
-[ficha completa de la empresa](/categorias/seguridad-contra-incendios/cdmx/meseci/)
+ficha completa de [MESECI](/categorias/seguridad-contra-incendios/cdmx/meseci/)
 reúne el catálogo de extintores, equipo para bomberos y sistemas fijos.
 
 > Esta página describe cómo MESECI presta el servicio de prueba hidrostática

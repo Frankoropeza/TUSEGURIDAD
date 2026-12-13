@@ -175,7 +175,7 @@ const totalPadron = padrones.reduce((n, x) => n + x.padron.total, 0);
               <span class="label muted col-span-12 sm:col-span-4">
                 {x.padron.modalidad} · corte {fechaCorta(x.padron.fechaCorte)}
               </span>
-              <span class="label col-span-12 text-signal sm:col-span-2 sm:text-right">Ver →</span>
+              <span class="label col-span-12 text-signal sm:col-span-2 sm:text-right">→</span>
             </a>
           </li>
         ))}
@@ -256,7 +256,7 @@ const totalPadron = padrones.reduce((n, x) => n + x.padron.total, 0);
                   ]}
                 >
                   <span class="flex items-baseline justify-between gap-2">
-                    <span class="label muted group-hover:text-paper/60">{c.data.abreviatura}</span>
+                    <span class="label muted group-hover:text-paper/60">{c.data.nombreCorto ?? c.data.nombre}</span>
                     {n > 0 && <span class="label text-signal">{nn(n)}</span>}
                   </span>
                   <span class="display-sm mt-6 block">{c.data.nombre}</span>

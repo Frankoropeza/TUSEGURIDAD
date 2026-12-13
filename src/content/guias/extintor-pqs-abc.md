@@ -116,7 +116,7 @@ Evita aceptar una cotización que dice “ABC para todo” sin explicar las exce
 
 LGA Contra Incendios declara vender extintores nuevos por clase de fuego y seleccionar el agente a partir de los materiales presentes en cada área. En su página de [venta de extintores certificados](/categorias/seguridad-contra-incendios/queretaro/lga-contra-incendios/venta-de-extintores-certificados/) señala que entrega documentación de soporte y propone ubicación tras revisar el inmueble.
 
-Consulta la [ficha de LGA Contra Incendios en el directorio](/categorias/seguridad-contra-incendios/queretaro/lga-contra-incendios/) para conocer los servicios declarados. Antes de contratar, confirma la clasificación del equipo, el alcance de la visita, la cobertura y las condiciones de mantenimiento. Para un panorama más amplio, revisa también [extintores para tu negocio](/guias/extintores-para-tu-negocio/).
+Consulta la ficha de [LGA Contra Incendios](/categorias/seguridad-contra-incendios/queretaro/lga-contra-incendios/) en el directorio para conocer los servicios declarados. Antes de contratar, confirma la clasificación del equipo, el alcance de la visita, la cobertura y las condiciones de mantenimiento. Para un panorama más amplio, revisa también [extintores para tu negocio](/guias/extintores-para-tu-negocio/).
 
 Una última regla ayuda a tomar mejores decisiones: documenta las excepciones. Si decides usar CO2 en un cuarto de control, clase K en cocina o PQS en pasillos, deja escrito qué riesgo atendía cada selección. Así, cuando cambie la administración o se agregue una actividad, nadie interpretará que el equipo se instaló por capricho.
 

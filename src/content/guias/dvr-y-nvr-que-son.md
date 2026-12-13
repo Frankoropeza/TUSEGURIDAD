@@ -142,7 +142,7 @@ Relaciona cada entregable de la propuesta con una comprobación: inventario, cá
 
 Registra pendientes con responsable y fecha de corrección. Un monitor con imágenes en vivo no demuestra que el historial se esté guardando. Verifica también que el reloj y la zona horaria permitan relacionar la grabación con las bitácoras del inmueble.
 
-Si se contrata operación además de equipo, la [ficha de GUPRI Seguridad Privada](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/) enlaza su servicio declarado de [monitoreo CCTV](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/monitoreo-cctv/). Úsalo para preguntar por revisión de grabaciones y atención de fallas; estos enlaces no acreditan instalación, compatibilidad o calidad del proveedor.
+Si se contrata operación además de equipo, la ficha de [GUPRI Seguridad Privada](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/) enlaza su servicio declarado de [monitoreo CCTV](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/monitoreo-cctv/). Úsalo para preguntar por revisión de grabaciones y atención de fallas; estos enlaces no acreditan instalación, compatibilidad o calidad del proveedor.
 
 Si todavía no decides qué cámaras poner, la guía de [tipos de cámaras de seguridad](/guias/tipos-de-camaras-de-seguridad/) ordena las opciones por punto del predio. Los instaladores por estado están en el rubro de [CCTV y videovigilancia](/categorias/cctv-videovigilancia/).
 

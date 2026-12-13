@@ -115,7 +115,7 @@ Para conectar la iluminación con las rutas, usa la guía de [punto de reunión 
 
 ## Revisa la señalización que acompaña a tus lámparas
 
-Según su [ficha de Proyecto Red en el directorio](/categorias/seguridad-contra-incendios/cdmx/proyectored/), la empresa declara señalización de emergencia bajo NOM-003-SEGOB, NOM-026-STPS y NMX-S-017. Su servicio de [señalización de emergencia NOM](/categorias/seguridad-contra-incendios/cdmx/proyectored/senalizacion-de-emergencia-nom/) describe la venta e instalación de señalamiento para rutas y salidas; confirma el alcance, materiales y criterios aplicables a tu proyecto.
+Según su ficha de [Proyecto Red](/categorias/seguridad-contra-incendios/cdmx/proyectored/) en el directorio, la empresa declara señalización de emergencia bajo NOM-003-SEGOB, NOM-026-STPS y NMX-S-017. Su servicio de [señalización de emergencia NOM](/categorias/seguridad-contra-incendios/cdmx/proyectored/senalizacion-de-emergencia-nom/) describe la venta e instalación de señalamiento para rutas y salidas; confirma el alcance, materiales y criterios aplicables a tu proyecto.
 
 Si la revisión revela problemas de rutas, equipo contra incendio o la clasificación del riesgo, una evaluación del inmueble debe separar qué puede corregirse de inmediato y qué requiere proyecto técnico. Las lámparas son una pieza de la evacuación, no un atajo para resolver todas las condiciones de seguridad.
 

@@ -128,7 +128,7 @@ Pregunta también por permisos y documentación vigente según el alcance del se
 
 ## Una referencia para organizar cobertura continua
 
-La [ficha de GUPRI Seguridad Privada en el directorio](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/) describe atención para plantas, CEDIS, corporativos y sucursales, con presencia declarada en diversas plazas. Su ficha indica que su servicio de vigilancia continua se apoya en turnos rotativos, consigna escrita por posición y relevo documentado. Antes de contratar, solicita y verifica los documentos vigentes que correspondan a tu operación.
+La ficha de [GUPRI Seguridad Privada](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/) en el directorio describe atención para plantas, CEDIS, corporativos y sucursales, con presencia declarada en diversas plazas. Su ficha indica que su servicio de vigilancia continua se apoya en turnos rotativos, consigna escrita por posición y relevo documentado. Antes de contratar, solicita y verifica los documentos vigentes que correspondan a tu operación.
 
 En su página de [vigilancia 24 horas](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/vigilancia-24-horas/) se describe la importancia de definir por escrito rol, relevo y suplencia. Úsala como una lista de temas para contrastar con tus necesidades, no como sustituto del levantamiento en sitio. Si la operación incluye guardias, también puedes revisar qué cubre un [servicio de guardias de seguridad](/servicios/guardias-de-seguridad/) antes de fijar la ruta.
 

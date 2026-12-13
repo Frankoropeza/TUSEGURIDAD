@@ -51,7 +51,7 @@ También revisa la fecha de actualización cuando esté disponible. Un dato que 
 
 Busca respuestas concretas a estas preguntas: ¿qué tipo de inmueble atiende?, ¿qué áreas cubre el servicio?, ¿incluye operación, suministro, instalación o mantenimiento?, ¿qué información debe proporcionar el cliente para recibir una propuesta? Si una ficha no detalla todo, úsala para formular las preguntas, no para llenar los huecos con suposiciones.
 
-Como ejemplo de navegación, la [ficha de SEPRICO Seguridad Privada para Condominios](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/) incluye una página de [guardias para condominios](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/guardias-para-condominios/). Consulta ambas para separar la identidad anunciada del alcance de un servicio. La mención no es un aval, una recomendación ni una comprobación de sus declaraciones o certificaciones.
+Como ejemplo de navegación, la ficha de [SEPRICO Seguridad Privada para Condominios](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/) incluye una página de [guardias para condominios](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/guardias-para-condominios/). Consulta ambas para separar la identidad anunciada del alcance de un servicio. La mención no es un aval, una recomendación ni una comprobación de sus declaraciones o certificaciones.
 
 El rubro de [seguridad privada](/categorias/seguridad-privada/) permite ubicar la categoría general, pero la comparación debe hacerse entre servicios con el mismo alcance. Dos fichas pueden usar las mismas palabras y describir operaciones muy distintas. Lleva por escrito tus necesidades para pedir la misma definición a cada empresa.
 
@@ -102,7 +102,7 @@ Usa estados descriptivos: «declarado en ficha», «documento recibido», «cons
 
 La [Ley Federal de Seguridad Privada](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFSP.pdf) distingue la prestación en varias entidades de la actividad limitada a una sola, sujeta al marco local. Por eso «permiso nacional» no es una respuesta suficiente: necesitas autoridad, titular, modalidad y territorio. La autorización federal tampoco sustituye automáticamente los requisitos locales que correspondan.
 
-Para afirmaciones laborales, la [consulta REPSE de la STPS](https://repse.stps.gob.mx/) es una herramienta diferente. Su aplicación depende del esquema de contratación de servicios especializados y puesta a disposición de trabajadores. No conviertas el registro en una insignia genérica para toda empresa que vende equipos o anuncia servicios de seguridad.
+Para afirmaciones laborales, la [REPSE de la STPS](https://repse.stps.gob.mx/) es una herramienta diferente. Su aplicación depende del esquema de contratación de servicios especializados y puesta a disposición de trabajadores. No conviertas el registro en una insignia genérica para toda empresa que vende equipos o anuncia servicios de seguridad.
 
 Una ficha puede citar un padrón con fecha de corte. Revisa qué autoridad lo emitió y qué actividades incluye antes de interpretar una coincidencia o ausencia. Si el dato no corresponde al momento de contratar, pide actualización. Una captura antigua puede documentar una situación pasada sin resolver la actual.
 

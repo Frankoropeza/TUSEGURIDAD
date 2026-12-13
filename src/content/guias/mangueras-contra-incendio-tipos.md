@@ -133,7 +133,7 @@ Cuando llegue la pieza, no esperes a la siguiente visita para abrirla. Comprueba
 - Estado físico de la chaqueta, forro y conexiones antes de firmar recepción.
 - Responsable que realizará la instalación o conexión al sistema.
 
-Si algo no coincide, documenta con fotos y detén la instalación hasta resolverlo. La [ficha de GAMA DE MÉXICO en el directorio](/categorias/seguridad-contra-incendios/cdmx/gamademexico/) indica que la empresa ofrece orientación sobre compatibilidad y hojas técnicas de los componentes que suministra. Úsala como apoyo de especificación, y conserva la responsabilidad del montaje con tu instalador o personal competente.
+Si algo no coincide, documenta con fotos y detén la instalación hasta resolverlo. La ficha de [GAMA DE MÉXICO](/categorias/seguridad-contra-incendios/cdmx/gamademexico/) en el directorio indica que la empresa ofrece orientación sobre compatibilidad y hojas técnicas de los componentes que suministra. Úsala como apoyo de especificación, y conserva la responsabilidad del montaje con tu instalador o personal competente.
 
 ### La manguera correcta empieza con una pregunta precisa
 

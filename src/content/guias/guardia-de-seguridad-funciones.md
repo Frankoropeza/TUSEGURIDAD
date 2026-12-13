@@ -118,7 +118,7 @@ Incluye también observaciones del propio personal. Quien cubre el acceso puede 
 
 ## Servicios relacionados para una cobertura residencial
 
-La [ficha de SeguridadPrivadaMX en el directorio](/categorias/seguridad-privada/cdmx/seguridadprivadamx/) señala que la empresa ofrece guardias por turnos en caseta y áreas comunes, con consigna por desarrollo y bitácora digital que la administración puede consultar. Es una declaración de la empresa, por lo que antes de contratar debes solicitar los permisos, la vigencia y el alcance que amparen tu servicio.
+La ficha de [SeguridadPrivadaMX](/categorias/seguridad-privada/cdmx/seguridadprivadamx/) en el directorio señala que la empresa ofrece guardias por turnos en caseta y áreas comunes, con consigna por desarrollo y bitácora digital que la administración puede consultar. Es una declaración de la empresa, por lo que antes de contratar debes solicitar los permisos, la vigencia y el alcance que amparen tu servicio.
 
 Puedes revisar su propuesta de [vigilancia 24/7](/categorias/seguridad-privada/cdmx/seguridadprivadamx/vigilancia-24-7/) y su servicio de [control de accesos](/categorias/seguridad-privada/cdmx/seguridadprivadamx/control-de-accesos/). Según esas páginas, el registro puede contemplar visitantes, proveedores y paquetería, mientras la autorización parte del residente. Comprueba en sitio si ese flujo se adapta a tus puertas, horarios y reglamento.
 

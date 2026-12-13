@@ -110,7 +110,7 @@ Para comparar presupuestos, entrega a los participantes la misma relación de eq
 
 Si se propone reemplazar una unidad, solicita la razón técnica y el identificador afectado. El objetivo no es mantener cualquier equipo indefinidamente, sino entender una decisión que implica gasto y cambios de inventario. Aclara también cómo se documentará el destino del equipo retirado.
 
-Para contrastar un alcance publicado puedes consultar la [ficha de MESECI](/categorias/seguridad-contra-incendios/cdmx/meseci/) y su servicio declarado de [recarga de extintores](/categorias/seguridad-contra-incendios/cdmx/meseci/recarga-de-extintores/). La referencia permite preparar preguntas; no acredita certificaciones, disponibilidad ni cumplimiento de un trabajo concreto. Confirma esos extremos directamente con documentación pertinente.
+Para contrastar un alcance publicado puedes consultar la ficha de [MESECI](/categorias/seguridad-contra-incendios/cdmx/meseci/) y su servicio declarado de [recarga de extintores](/categorias/seguridad-contra-incendios/cdmx/meseci/recarga-de-extintores/). La referencia permite preparar preguntas; no acredita certificaciones, disponibilidad ni cumplimiento de un trabajo concreto. Confirma esos extremos directamente con documentación pertinente.
 
 Al recibir, confronta los identificadores de salida y retorno, las intervenciones reportadas y las ubicaciones finales. Si el comprobante solo menciona un lote sin distinguir unidades, pide una relación que permita dar seguimiento a cada una. Una fotografía de contexto puede complementar el registro interno, evitando captar personas o información del negocio innecesariamente.
 

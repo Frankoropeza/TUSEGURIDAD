@@ -104,7 +104,7 @@ Evita colocar señales detrás de puertas, sobre muros que se usan para anuncios
 
 Al solicitar el trabajo, pide plano o relación de ubicaciones, evidencia de la instalación y criterios para futuras reposiciones. Según su ficha, [FIREFIGHTER.COM.MX](https://firefighter.com.mx/) declara hacer levantamiento del inmueble, definir rutas y puntos de reunión, y entregar señalización colocada con memoria fotográfica para el expediente.
 
-Consulta la [ficha de FIREFIGHTER.COM.MX en el directorio](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/) y el servicio de [señalamientos de protección civil](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/senalamientos-de-proteccion-civil/). Para extender la revisión, relaciona los señalamientos de equipo contra incendio con el inventario de [extintores para tu negocio](/guias/extintores-para-tu-negocio/).
+Consulta la ficha de [FIREFIGHTER.COM.MX](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/) en el directorio y el servicio de [señalamientos de protección civil](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/senalamientos-de-proteccion-civil/). Para extender la revisión, relaciona los señalamientos de equipo contra incendio con el inventario de [extintores para tu negocio](/guias/extintores-para-tu-negocio/).
 
 ## Prueba la comprensión, no solo la instalación
 

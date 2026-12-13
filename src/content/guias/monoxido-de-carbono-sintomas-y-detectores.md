@@ -102,7 +102,7 @@ Programa mantenimiento de equipos que usan combustible y conserva registro de fe
 
 ## Diseño y documentación de una alarma contra incendio
 
-Según su información publicada, [FIREFIGHTER.COM.MX](https://firefighter.com.mx/) declara instalar sistemas con detectores de humo, calor y gas, paneles convencionales o direccionables, y entregar memoria de cálculo, planos de lo construido, matriz causa-efecto y prueba documentada de cada dispositivo. Puedes revisar la [ficha de FIREFIGHTER.COM.MX en el directorio](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/) y su página de [sistema de alarma contra incendio](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/sistema-de-alarma-contra-incendio/).
+Según su información publicada, [FIREFIGHTER.COM.MX](https://firefighter.com.mx/) declara instalar sistemas con detectores de humo, calor y gas, paneles convencionales o direccionables, y entregar memoria de cálculo, planos de lo construido, matriz causa-efecto y prueba documentada de cada dispositivo. Puedes revisar la ficha de [FIREFIGHTER.COM.MX](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/) en el directorio y su página de [sistema de alarma contra incendio](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/sistema-de-alarma-contra-incendio/).
 
 Al pedir una propuesta, describe las fuentes de combustión y los horarios de ocupación, no solo los metros del local. Si una alarma suena o alguien presenta malestar compatible con una posible exposición, la instrucción inmediata sigue siendo salir a aire fresco y llamar al 911.
 

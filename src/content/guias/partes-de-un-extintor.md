@@ -118,7 +118,7 @@ Tampoco uses el extintor para practicar sin prever su recarga posterior. Despué
 
 ## Dónde pedir una revisión técnica
 
-Para una evaluación por área, [FIREFIGHTER.COM.MX declara](https://firefighter.com.mx/) que suministra extintores por clase de fuego con cálculo de cantidad y capacidad, señalización, recarga y prueba hidrostática con reporte fechado. Puedes contrastar ese alcance con su [ficha de FIREFIGHTER.COM.MX en el directorio](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/) y su página de [extintores por clase de fuego](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/extintores-por-clase-de-fuego/).
+Para una evaluación por área, [FIREFIGHTER.COM.MX declara](https://firefighter.com.mx/) que suministra extintores por clase de fuego con cálculo de cantidad y capacidad, señalización, recarga y prueba hidrostática con reporte fechado. Puedes contrastar ese alcance con su ficha de [FIREFIGHTER.COM.MX](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/) en el directorio y su página de [extintores por clase de fuego](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/extintores-por-clase-de-fuego/).
 
 Al cotizar, pide que te expliquen el agente propuesto para cada zona, el alcance de mantenimiento y los documentos que recibirás. Si estás empezando por lo básico, también puede servirte esta guía sobre [extintores para tu negocio](/guias/extintores-para-tu-negocio/).
 

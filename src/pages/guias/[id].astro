@@ -147,7 +147,7 @@ const relacionadas = g.empresas
               {relacionadas.map((e) => (
                 <li class="rule">
                   <a href={hrefEmpresa(e)} class="flex items-baseline justify-between gap-3 py-3">
-                    <span class="text-sm leading-snug underline-hover">Ficha de {e.data.nombre}</span>
+                    <span class="text-sm leading-snug underline-hover">{e.data.nombre}</span>
                     <span class="label muted">→</span>
                   </a>
                 </li>
@@ -158,7 +158,7 @@ const relacionadas = g.empresas
 
         <div class="rule mt-10 pt-6">
           <p class="text-sm leading-snug">¿Buscas proveedor? Consulta el padrón del directorio.</p>
-          <a href="/empresas/" class="cta-solid mt-6">Ver padrón →</a>
+          <a href="/empresas/" class="cta-solid mt-6">Padrón →</a>
         </div>
       </aside>
     </div>

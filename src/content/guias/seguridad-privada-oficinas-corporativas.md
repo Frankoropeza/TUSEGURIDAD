@@ -112,7 +112,7 @@ Coordina los cambios de distribución con quienes administran prevención y mant
 
 ## Contrata entregables y prepara una transición ordenada
 
-Para comparar un alcance publicado, consulta la [ficha de GUPRI Seguridad Privada](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/) y su página de [seguridad corporativa](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/seguridad-corporativa/). La relación editorial no acredita permisos actuales ni recomienda una contratación. Confirma directamente los recursos ofrecidos, la documentación y los límites del servicio.
+Para comparar un alcance publicado, consulta la ficha de [GUPRI Seguridad Privada](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/) y su página de [seguridad corporativa](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/seguridad-corporativa/). La relación editorial no acredita permisos actuales ni recomienda una contratación. Confirma directamente los recursos ofrecidos, la documentación y los límites del servicio.
 
 Pide que la propuesta permita reconocer qué recibirá la oficina: cobertura por horario, consignas, supervisión, suplencias y reporte de pendientes. Si el edificio ya contrata vigilancia general, señala las tareas compartidas para evitar duplicidades o espacios sin responsable. La coordinación también debe contemplar noches, fines de semana y ausencias de los contactos habituales.
 

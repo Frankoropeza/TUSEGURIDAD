@@ -209,7 +209,7 @@ si la evacuación mejora de un ejercicio a otro. Empresas en Coyoacán,
 Iztapalapa o Venustiano Carranza en CDMX, y en Ecatepec, Tultitlán o
 Atizapán en el Estado de México, pueden agendar diagnóstico y capacitación
 directamente en sus instalaciones. La
-[ficha completa de MESECI](/categorias/seguridad-contra-incendios/cdmx/meseci/)
+ficha completa de [MESECI](/categorias/seguridad-contra-incendios/cdmx/meseci/)
 reúne el resto de servicios relacionados, incluida la asesoría técnica
 previa a cualquier compra de equipo.
 

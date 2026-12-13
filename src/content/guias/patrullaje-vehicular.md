@@ -123,7 +123,7 @@ Cuando hay varios desarrollos, procura homologar categorías de reporte. Así un
 
 ## Un proveedor que puedes contrastar con tus requisitos
 
-La [ficha de SeguridadPrivadaMX en el directorio](/categorias/seguridad-privada/cdmx/seguridadprivadamx/) indica que la empresa presta servicios a condominios, fraccionamientos y residenciales en CDMX y municipios del norponiente del Estado de México. Declara contar con patrullaje en unidad rotulada con GPS y un recorrido definido con la mesa directiva. Solicita los permisos, condiciones y documentación vigentes antes de tomar esa información como base de contratación.
+La ficha de [SeguridadPrivadaMX](/categorias/seguridad-privada/cdmx/seguridadprivadamx/) en el directorio indica que la empresa presta servicios a condominios, fraccionamientos y residenciales en CDMX y municipios del norponiente del Estado de México. Declara contar con patrullaje en unidad rotulada con GPS y un recorrido definido con la mesa directiva. Solicita los permisos, condiciones y documentación vigentes antes de tomar esa información como base de contratación.
 
 Su página de [patrullaje vehicular](/categorias/seguridad-privada/cdmx/seguridadprivadamx/patrullaje-vehicular/) describe puntos de control, variación de recorridos y reportes confrontables con el servicio contratado. Si tu problema principal es filtrar entradas, revisa primero un [servicio de control de accesos](/servicios/guardias-de-seguridad/) y decide después qué zonas necesitan rondines.
 

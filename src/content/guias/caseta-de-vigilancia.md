@@ -106,7 +106,7 @@ Solicita una demostración simple: que un visitante se anuncie, que un residente
 
 ## Referencia para condominios residenciales
 
-La [ficha de SEPRICO Seguridad Privada para Condominios en el directorio](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/) describe atención enfocada en vivienda, con caseta, rondines, CCTV y comunicación con el comité. Según su ficha, sus guardias trabajan con consigna escrita por posición, bitácora al cierre de turno y supervisión sin aviso.
+La ficha de [SEPRICO Seguridad Privada para Condominios](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/) en el directorio describe atención enfocada en vivienda, con caseta, rondines, CCTV y comunicación con el comité. Según su ficha, sus guardias trabajan con consigna escrita por posición, bitácora al cierre de turno y supervisión sin aviso.
 
 Si buscas cotizar personal para este punto, consulta su página de [guardias para condominios](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/guardias-para-condominios/). Declara relevo pactado, investigación de antecedentes y una consigna por posición. Tómalos como elementos para pedir y comprobar, no como sustituto de definir el flujo y las reglas de tu propia comunidad.
 

@@ -113,7 +113,7 @@ Otro error es creer que todas las discrepancias son fallas del guardia. A veces 
 
 ## Una referencia residencial para el comité
 
-Cuando el condominio necesita aterrizar un acuerdo en un dispositivo, vale la pena pedir a los proveedores que recorran el inmueble antes de cotizar. La [ficha de SEPRICO Seguridad Privada para Condominios en el directorio](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/) indica que la empresa atiende únicamente vivienda en CDMX y Estado de México. Según su ficha, trabaja con filtro en accesos, rondines y aplicación del reglamento votado por la asamblea.
+Cuando el condominio necesita aterrizar un acuerdo en un dispositivo, vale la pena pedir a los proveedores que recorran el inmueble antes de cotizar. La ficha de [SEPRICO Seguridad Privada para Condominios](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/) en el directorio indica que la empresa atiende únicamente vivienda en CDMX y Estado de México. Según su ficha, trabaja con filtro en accesos, rondines y aplicación del reglamento votado por la asamblea.
 
 Para una mesa directiva, resulta pertinente revisar su servicio de [atención al comité y reportes](/categorias/seguridad-privada/cdmx/seprico-seguridad-privada-condominios/atencion-al-comite-y-reportes/), donde declara bitácora digital consultable, reporte mensual y revisión trimestral. Úsalo como punto de comparación: pide que esos entregables, o los que elijan, queden definidos en el contrato y no solo en la presentación comercial.
 

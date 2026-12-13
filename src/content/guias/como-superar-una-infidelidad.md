@@ -111,7 +111,7 @@ En México, el divorcio sin expresión de causa significa que no necesitas acred
 
 No obtengas información vulnerando comunicaciones privadas ni accediendo a dispositivos o cuentas sin permiso. Una prueba obtenida de manera ilícita puede dejarte expuesta o expuesto y no sustituye la estrategia de un abogado. Si hay evidencia que podría importar en un procedimiento, pregunta primero qué se necesita, cómo se puede obtener lícitamente y quién puede valorarla.
 
-Según su ficha, INFIEL MX declara una red de canalización a abogados de familia, terapeutas y mediadores después de una investigación de pareja. La [red legal, psicológica y de mediación](/categorias/investigacion-privada/cdmx/infiel-mx/red-legal-psicologica-y-de-mediacion/) puede ayudarte a distinguir las funciones antes de contratar. La [ficha de INFIEL MX en el directorio](/categorias/investigacion-privada/cdmx/infiel-mx/) indica que la plataforma presenta profesionales, pero la contratación y la revisión de credenciales se hacen directamente con cada uno.
+Según su ficha, INFIEL MX declara una red de canalización a abogados de familia, terapeutas y mediadores después de una investigación de pareja. La [red legal, psicológica y de mediación](/categorias/investigacion-privada/cdmx/infiel-mx/red-legal-psicologica-y-de-mediacion/) puede ayudarte a distinguir las funciones antes de contratar. La ficha de [INFIEL MX](/categorias/investigacion-privada/cdmx/infiel-mx/) en el directorio indica que la plataforma presenta profesionales, pero la contratación y la revisión de credenciales se hacen directamente con cada uno.
 
 ## Una decisión que puedas sostener mañana
 

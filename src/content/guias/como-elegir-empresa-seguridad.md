@@ -108,7 +108,7 @@ Plantea situaciones concretas durante la visita. Qué ocurre si un visitante lle
 
 Cuando el servicio incluya tecnología, diferencia suministro, instalación, operación y mantenimiento. Una persona en caseta puede registrar accesos sin administrar la base de credenciales; un operador de cámaras puede observar sin tener autorización para exportar grabaciones. Define quién conserva las contraseñas institucionales y cómo se revocan accesos al cambiar personal.
 
-Como ejemplo de información que puede revisarse, la [ficha de GUPRI Seguridad Privada](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/) tiene una página de [control de acceso](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/control-de-acceso/). Puedes usar el servicio declarado para formular preguntas sobre altas, bajas y responsabilidades. Su inclusión aquí no acredita permisos, cobertura efectiva o calidad, ni constituye una recomendación de contratación.
+Como ejemplo de información que puede revisarse, la ficha de [GUPRI Seguridad Privada](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/) tiene una página de [control de acceso](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/control-de-acceso/). Puedes usar el servicio declarado para formular preguntas sobre altas, bajas y responsabilidades. Su inclusión aquí no acredita permisos, cobertura efectiva o calidad, ni constituye una recomendación de contratación.
 
 ## Acuerda cómo se manejarán registros y datos personales
 

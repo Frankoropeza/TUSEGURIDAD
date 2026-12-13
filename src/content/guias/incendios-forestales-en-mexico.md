@@ -94,7 +94,7 @@ La NFPA 1950, edición 2025, consolidó referencias que incluían la antigua NFP
 
 ## Dónde consultar equipo para brigadas
 
-Según su ficha, [FIREFIGHTER.COM.MX](https://firefighter.com.mx/) declara ofrecer ropa forestal, casco, goggles, herramienta manual, mochilas aspersoras de 20 litros y equipo motorizado en paquetes por brigada. Consulta la [ficha de FIREFIGHTER.COM.MX en el directorio](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/) y el detalle de su [equipo para incendios forestales](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/equipo-para-incendios-forestales/).
+Según su ficha, [FIREFIGHTER.COM.MX](https://firefighter.com.mx/) declara ofrecer ropa forestal, casco, goggles, herramienta manual, mochilas aspersoras de 20 litros y equipo motorizado en paquetes por brigada. Consulta la ficha de [FIREFIGHTER.COM.MX](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/) en el directorio y el detalle de su [equipo para incendios forestales](/categorias/seguridad-contra-incendios/cdmx/firefighter-com-mx/equipo-para-incendios-forestales/).
 
 Pide una propuesta que indique qué se entrega por brigadista y qué se comparte por cuadrilla. Para información de temporada, prevención y reportes, acude a los canales oficiales de CONAFOR y protección civil, no a publicaciones sin origen identificable.
 

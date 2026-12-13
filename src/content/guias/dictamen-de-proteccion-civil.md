@@ -118,6 +118,6 @@ Pide una copia legible de lo que se entregue y resguárdala con control de versi
 
 ## Dónde pedir una evaluación relacionada con el inmueble
 
-La [ficha de Proyecto Red en el directorio](/categorias/seguridad-contra-incendios/cdmx/proyectored/) declara asesoría técnica y dictamen de protección civil a partir de una visita al inmueble, con revisión de giro, materiales y normas que puedan aplicar. Consulta el alcance que publica en [asesoría técnica y dictamen de protección civil](/categorias/seguridad-contra-incendios/cdmx/proyectored/asesoria-tecnica-y-dictamen-de-proteccion-civil/) y confirma con la empresa si el servicio responde a tu entidad, municipio y trámite.
+La ficha de [Proyecto Red](/categorias/seguridad-contra-incendios/cdmx/proyectored/) en el directorio declara asesoría técnica y dictamen de protección civil a partir de una visita al inmueble, con revisión de giro, materiales y normas que puedan aplicar. Consulta el alcance que publica en [asesoría técnica y dictamen de protección civil](/categorias/seguridad-contra-incendios/cdmx/proyectored/asesoria-tecnica-y-dictamen-de-proteccion-civil/) y confirma con la empresa si el servicio responde a tu entidad, municipio y trámite.
 
 Si tu siguiente paso es ordenar las acciones de respuesta, la guía de [plan de contingencia y plan de emergencia](/guias/plan-de-contingencia-y-plan-de-emergencia/) puede ayudarte a convertir hallazgos en responsables, rutas y seguimiento. El mejor expediente es el que coincide con un inmueble que realmente se puede evacuar y operar con mayor seguridad.

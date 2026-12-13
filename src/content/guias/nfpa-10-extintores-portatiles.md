@@ -119,7 +119,7 @@ Después compara la propuesta con un recorrido propio. Comprueba que el extintor
 
 LGA Contra Incendios declara ofrecer [recarga de extintores](/categorias/seguridad-contra-incendios/queretaro/lga-contra-incendios/recarga-de-extintores/) y un programa de [mantenimiento preventivo de equipo](/categorias/seguridad-contra-incendios/queretaro/lga-contra-incendios/mantenimiento-preventivo-de-equipo/). Según sus páginas, incluyen revisión de componentes y bitácora de servicio para extintores, señalización e hidrantes cuando corresponda.
 
-Consulta el alcance publicado en la [ficha de LGA Contra Incendios en el directorio](/categorias/seguridad-contra-incendios/queretaro/lga-contra-incendios/). Antes de contratar, confirma la aplicación de NFPA 10 a tu proyecto, las normas mexicanas que se atenderán y los entregables de cada visita.
+Consulta el alcance publicado en la ficha de [LGA Contra Incendios](/categorias/seguridad-contra-incendios/queretaro/lga-contra-incendios/) en el directorio. Antes de contratar, confirma la aplicación de NFPA 10 a tu proyecto, las normas mexicanas que se atenderán y los entregables de cada visita.
 
 No confundas la inspección de un extintor con la evaluación de todo el inmueble. Una revisión puede confirmar que un cilindro sigue en su punto, pero la clasificación de riesgo debe actualizarse si cambian procesos, materiales o distribución. En una ampliación, pregunta si se modificaron las distancias de recorrido, si hay nuevas fuentes de ignición y si la brigada conserva cobertura en todos los turnos.
 

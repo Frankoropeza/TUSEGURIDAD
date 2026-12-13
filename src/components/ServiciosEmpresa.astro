@@ -74,7 +74,7 @@ const enlace = (nombre: string): string | undefined => {
 };
 
 const pie = (nombre: string): string => {
-  if (fichas.has(slugServicio(nombre))) return 'Ver el servicio';
+  if (fichas.has(slugServicio(nombre))) return nombre;
   if (whatsapp) return 'Cotizar por WhatsApp';
   if (telefono) return 'Llamar';
   if (email) return 'Escribir por correo';

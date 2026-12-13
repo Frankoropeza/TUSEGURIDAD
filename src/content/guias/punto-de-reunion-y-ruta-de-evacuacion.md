@@ -124,6 +124,6 @@ También avisa a proveedores recurrentes y personal eventual. Quien llega todos 
 
 ## Lleva la señalización a una solución verificable
 
-La señalización debe basarse en el trayecto real y en las normas que apliquen a tu operación. En la [ficha de Proyecto Red en el directorio](/categorias/seguridad-contra-incendios/cdmx/proyectored/), la empresa declara señalización de emergencia bajo NOM-003-SEGOB, NOM-026-STPS y NMX-S-017. Puedes revisar el alcance que publica en su servicio de [señalización de emergencia NOM](/categorias/seguridad-contra-incendios/cdmx/proyectored/senalizacion-de-emergencia-nom/), y confirmar directamente qué piezas y revisión corresponden a tu inmueble.
+La señalización debe basarse en el trayecto real y en las normas que apliquen a tu operación. En la ficha de [Proyecto Red](/categorias/seguridad-contra-incendios/cdmx/proyectored/) en el directorio, la empresa declara señalización de emergencia bajo NOM-003-SEGOB, NOM-026-STPS y NMX-S-017. Puedes revisar el alcance que publica en su servicio de [señalización de emergencia NOM](/categorias/seguridad-contra-incendios/cdmx/proyectored/senalizacion-de-emergencia-nom/), y confirmar directamente qué piezas y revisión corresponden a tu inmueble.
 
 Para conectar las rutas con responsables, comunicación y recuperación posterior, sigue con la guía de [plan de contingencia y plan de emergencia](/guias/plan-de-contingencia-y-plan-de-emergencia/). El letrero es solo una parte: lo que protege al grupo es que todas las personas sepan hacia dónde ir y qué hacer cuando llegan.

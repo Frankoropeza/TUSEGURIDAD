@@ -138,6 +138,6 @@ Si contratas vigilancia, revisa que la comunicación forme parte del alcance, co
 
 La [guía para elegir una empresa de seguridad](/guias/como-elegir-empresa-seguridad/) explica cómo pedir la consigna por escrito antes de firmar, y la página de [guardias de seguridad](/servicios/guardias-de-seguridad/) detalla qué más exigir al proveedor. Para comparar empresas por estado, entra al rubro de [seguridad privada](/categorias/seguridad-privada/).
 
-La [ficha de GUPRI Seguridad Privada](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/) y su página de [vigilancia 24 horas](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/vigilancia-24-horas/) son referencias existentes para plantear preguntas sobre coordinación y relevos. Estos enlaces no acreditan un sistema de radio, autorización o desempeño concreto, ni constituyen un aval de contratación.
+La ficha de [GUPRI Seguridad Privada](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/) y su página de [vigilancia 24 horas](/categorias/seguridad-privada/cdmx/gupri-seguridad-privada/vigilancia-24-horas/) son referencias existentes para plantear preguntas sobre coordinación y relevos. Estos enlaces no acreditan un sistema de radio, autorización o desempeño concreto, ni constituyen un aval de contratación.
 
 > Esta guía describe prácticas de radiocomunicación de uso común. No sustituye la consigna ni los procedimientos que fije la empresa responsable del servicio, que son los que rigen en cada puesto.
